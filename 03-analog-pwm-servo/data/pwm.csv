@@ -1,0 +1,5 @@
+analogwrite,duty_percent,expected_V,measured_V
+0,0,0,0
+64,25.1,1.17,1.19
+127,49.8,2.33,2.34
+255,100,4.68,4.68

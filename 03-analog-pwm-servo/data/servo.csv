@@ -1,0 +1,4 @@
+angle_deg,pot_reading,expected_pulse_ms,expected_avg_V,measured_avg_V,pulse_from_measurement_ms
+0,0,0.54,0.14,0.10,0.40
+90,510,1.47,0.37,0.36,1.43
+180,1023,2.40,0.60,0.57,2.27
