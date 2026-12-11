@@ -36,6 +36,12 @@ Serial Plotter: ![serial plotter](images/serial-plotter.png)
 
 Video: [exp2-pot-led.mp4](videos/exp2-pot-led.mp4)
 
+
+
+https://github.com/user-attachments/assets/50cc9e4f-7d34-42b3-9b3a-f9f3614ebda1
+
+
+
 Data: [pwm.csv](data/pwm.csv)
 
 ## Experiment 3 – Potentiometer → servo angle
@@ -50,6 +56,12 @@ I measured the average voltage on the signal pin and estimated the pulse length 
 
 So I could check the servo signal with a multimeter, without an oscilloscope.
 Video: [exp3-servo.mp4](videos/exp3-servo.mp4)
+
+
+
+https://github.com/user-attachments/assets/f04749c6-9c05-42cd-bda0-07ee35567bc2
+
+
 
 Data: [servo.csv](data/servo.csv)
 
